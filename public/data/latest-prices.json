@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-29",
   "prices": {
     "PKO": {
       "close": 104.7,
@@ -32,14 +32,14 @@
       "low": 234.9
     },
     "PZU": {
-      "close": 73.68,
-      "change": 0,
-      "changePercent": 0,
-      "date": "2026-12-23",
-      "volume": 0,
-      "open": 73.68,
-      "high": 73.68,
-      "low": 73.68
+      "close": 68.64,
+      "change": -5.04,
+      "changePercent": -6.84,
+      "date": "2026-12-28",
+      "volume": 1324480,
+      "open": 67.6,
+      "high": 68.72,
+      "low": 67.46
     },
     "PEO": {
       "close": 232.4,
